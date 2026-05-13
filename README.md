@@ -1,16 +1,33 @@
-## Hi there 👋
+# Olá, eu sou Helison Ramos
 
-<!--
-**helisonramos/helisonramos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Atualmente estou direcionando minha trajetória profissional para a área de dados, com foco em Data Analytics, Business Intelligence, Python, SQL e Power BI.
 
-Here are some ideas to get you started:
+Tenho interesse em transformar dados em análises claras, dashboards objetivos e soluções que apoiem a tomada de decisão. Estou desenvolvendo projetos práticos para consolidar meu portfólio e demonstrar minha evolução técnica.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Áreas de interesse
+
+- Data Analytics
+- Business Intelligence
+- Análise e tratamento de dados
+- Automação com Python
+- SQL para consultas e análise
+- Dashboards com Power BI
+
+## Tecnologias em estudo
+
+- Python
+- SQL
+- Power BI
+- Excel
+- Git e GitHub
+
+## Projetos em desenvolvimento
+
+- Dashboards interativos em Power BI
+- Análises exploratórias com Python
+- Consultas SQL aplicadas a bases relacionais
+- Automação de tarefas e organização de dados
+
+## Contato
+
+- LinkedIn: www.linkedin.com/in/helison-ramos-9a4628232
